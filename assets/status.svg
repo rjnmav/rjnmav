@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 361" width="960" height="361" role="img" font-family="ui-monospace,SFMono-Regular,'DejaVu Sans Mono',Menlo,Consolas,monospace" font-size="15">
+<title>systemctl status rajan.service: active (running)</title>
+<style>text{white-space:pre}.l{animation:in .35s ease-out backwards}.b{animation:bl 1.1s steps(1) infinite}@keyframes in{from{opacity:0;transform:translateY(5px)}}@keyframes bl{50%{opacity:0}}@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style>
+<rect x="0.5" y="0.5" width="959" height="360" rx="14" fill="#0c1220" stroke="#2a3350"/>
+<circle cx="24" cy="21" r="6" fill="#ff5d73"/><circle cx="44" cy="21" r="6" fill="#ffcf6b"/><circle cx="64" cy="21" r="6" fill="#5ee08f"/>
+<text class="l" style="animation-delay:0.00s" x="24" y="58" xml:space="preserve"><tspan fill="#5ee08f">rajan@github</tspan><tspan fill="#8f9bb8">:~$ </tspan><tspan fill="#e2e8f5">systemctl status rajan.service</tspan></text>
+<text class="l" style="animation-delay:0.16s" x="24" y="81" xml:space="preserve"><tspan fill="#5ee08f">● </tspan><tspan fill="#e2e8f5">rajan.service</tspan><tspan fill="#8f9bb8"> - Talks to systemd over D-Bus so you don&#x27;t have to</tspan></text>
+<text class="l" style="animation-delay:0.32s" x="24" y="104" xml:space="preserve"><tspan fill="#8f9bb8">     Loaded: </tspan><tspan fill="#e2e8f5">loaded (/etc/gujarat/rajan.service; </tspan><tspan fill="#5ee08f">enabled</tspan><tspan fill="#e2e8f5">; preset: curious)</tspan></text>
+<text class="l" style="animation-delay:0.48s" x="24" y="127" xml:space="preserve"><tspan fill="#8f9bb8">     Active: </tspan><tspan fill="#5ee08f">active (running)</tspan><tspan fill="#e2e8f5"> on Linux for 6+ years</tspan></text>
+<text class="l" style="animation-delay:0.64s" x="24" y="150" xml:space="preserve"><tspan fill="#8f9bb8">      Tasks: </tspan><tspan fill="#e2e8f5">4 threads and an observer keeping them honest</tspan></text>
+<text class="l" style="animation-delay:0.80s" x="24" y="173" xml:space="preserve"><tspan fill="#8f9bb8">     Memory: </tspan><tspan fill="#e2e8f5">flat for weeks </tspan><tspan fill="#ffcf6b">(it wasn&#x27;t always)</tspan></text>
+<text class="l" style="animation-delay:0.96s" x="24" y="196" xml:space="preserve"><tspan fill="#8f9bb8">     CGroup: </tspan><tspan fill="#e2e8f5">/rajan.slice</tspan></text>
+<text class="l" style="animation-delay:1.12s" x="24" y="219" xml:space="preserve"><tspan fill="#8f9bb8">             ├─</tspan><tspan fill="#7fd6ff">servicedeck</tspan><tspan fill="#e2e8f5">      manage systemd here, or on any box over SSH</tspan></text>
+<text class="l" style="animation-delay:1.28s" x="24" y="242" xml:space="preserve"><tspan fill="#8f9bb8">             ├─</tspan><tspan fill="#7fd6ff">inspection</tspan><tspan fill="#e2e8f5">       cameras + PLCs + Jetsons on factory floors</tspan></text>
+<text class="l" style="animation-delay:1.44s" x="24" y="265" xml:space="preserve"><tspan fill="#8f9bb8">             ├─</tspan><tspan fill="#7fd6ff">docker-handbook</tspan><tspan fill="#e2e8f5">  containers, from namespaces up</tspan></text>
+<text class="l" style="animation-delay:1.60s" x="24" y="288" xml:space="preserve"><tspan fill="#8f9bb8">             └─</tspan><tspan fill="#7fd6ff">side-quests</tspan><tspan fill="#e2e8f5">      robots, an IEEE paper, this room</tspan></text>
+<text class="l" style="animation-delay:1.92s" x="24" y="334" xml:space="preserve"><tspan fill="#8f9bb8">journal: </tspan><tspan fill="#ffcf6b">saved a second per image. Spent them all on this README.</tspan></text>
+<rect x="24" y="336" width="9" height="15" rx="0" fill="#e2e8f5" class="b"/></svg>
