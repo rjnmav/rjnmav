@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 300" width="1000" height="300" role="img" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Ubuntu,Helvetica,Arial,sans-serif">
+<title>Rajan Panchal, software engineer working in Python on Linux</title>
+<style>.p{animation:p 3s ease-in-out infinite}@keyframes p{50%{opacity:.35}}
+.f{stroke-dasharray:5 9;animation:f 1.4s linear infinite}@keyframes f{to{stroke-dashoffset:-14}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style>
+<defs><linearGradient id="g" x2="1" y2="1"><stop stop-color="#f8fafc"/><stop offset="1" stop-color="#dbeafe"/></linearGradient></defs>
+<rect x=".5" y=".5" width="999" height="299" rx="16" fill="url(#g)" stroke="#c3d2e8"/>
+<text x="48" y="122" font-size="54" font-weight="700" fill="#0f172a">Rajan Panchal</text>
+<text x="50" y="163" font-size="23" fill="#2563eb" font-weight="600">Software engineer. Python, Linux, systems.</text>
+<text x="50" y="203" font-size="18" fill="#475569">Creator of ServiceDeck, an open-source</text>
+<text x="50" y="228" font-size="18" fill="#475569">manager for systemd services</text>
+<path class="f" d="M720 150 C770 150 770 58 820 58" fill="none" stroke="#2563eb" stroke-width="2.5"/>
+<path class="f" d="M720 150 C770 150 770 150 820 150" fill="none" stroke="#2563eb" stroke-width="2.5"/>
+<path class="f" d="M720 150 C770 150 770 242 820 242" fill="none" stroke="#2563eb" stroke-width="2.5"/>
+<rect x="820" y="32" width="138" height="52" rx="10" fill="#ffffff" stroke="#c3d2e8" stroke-width="1.5"/><circle class="p" cx="842" cy="58" r="5.5" fill="#15803d"/><text x="858" y="64" font-size="16" fill="#0f172a" font-family="ui-monospace,SFMono-Regular,'DejaVu Sans Mono',Menlo,Consolas,monospace">web1</text>
+<rect x="820" y="124" width="138" height="52" rx="10" fill="#ffffff" stroke="#c3d2e8" stroke-width="1.5"/><circle class="p" cx="842" cy="150" r="5.5" fill="#15803d"/><text x="858" y="156" font-size="16" fill="#0f172a" font-family="ui-monospace,SFMono-Regular,'DejaVu Sans Mono',Menlo,Consolas,monospace">db1</text>
+<rect x="820" y="216" width="138" height="52" rx="10" fill="#ffffff" stroke="#c3d2e8" stroke-width="1.5"/><circle class="p" cx="842" cy="242" r="5.5" fill="#15803d"/><text x="858" y="248" font-size="16" fill="#0f172a" font-family="ui-monospace,SFMono-Regular,'DejaVu Sans Mono',Menlo,Consolas,monospace">edge-cam</text>
+<rect x="572" y="108" width="148" height="84" rx="12" fill="#ffffff" stroke="#2563eb" stroke-width="2"/><text x="646" y="144" font-size="17" font-weight="700" fill="#0f172a" text-anchor="middle">ServiceDeck</text><text x="646" y="169" font-size="13" fill="#475569" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,'DejaVu Sans Mono',Menlo,Consolas,monospace">D-Bus + SSH</text></svg>
